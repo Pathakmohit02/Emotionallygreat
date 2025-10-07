@@ -1,0 +1,102 @@
+.techniques-container {
+  max-width: 700px;
+  margin: 40px auto 0 auto;
+  padding: 0 16px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.heading {
+  text-align: center;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #345285;
+  margin-bottom: 30px;
+  word-break: break-word;
+}
+
+.techniques-list {
+  border-radius: 8px;
+  border: 1px solid #dedede;
+  background: #fff;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.technique-item + .technique-item {
+  border-top: 1px solid #ececec;
+}
+
+.technique-title {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  font-size: 1.15rem;
+  padding: 20px 18px;
+  font-weight: 600;
+  background: #fff;
+  transition: background 0.2s;
+  align-items: center;
+}
+
+.technique-title:hover {
+  background: #f4fcfd;
+}
+
+.arrow {
+  transition: transform 0.2s;
+  font-size: 1.3rem;
+}
+
+.arrow.open {
+  transform: rotate(90deg);
+}
+
+.technique-desc {
+  background: #94e2e4;
+  margin: 0;
+  padding: 15px 18px;
+  color: #1b2a36;
+  font-size: 1rem;
+  border-bottom: 1px solid #dedede;
+  border-radius: 0 0 7px 7px;
+  word-break: break-word;
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+  .techniques-container {
+    max-width: 100%;
+    padding: 0 4vw;
+    margin: 20px auto 0 auto;
+  }
+  .heading {
+    font-size: 1.5rem;
+    padding: 0 4vw;
+  }
+  .technique-title {
+    font-size: 1rem;
+    padding: 14px 10px;
+  }
+  .technique-desc {
+    font-size: 0.97rem;
+    padding: 10px 10px;
+    border-radius: 0 0 6px 6px;
+  }
+}
+
+@media (max-width: 400px) {
+  .techniques-container {
+    padding: 0 2vw;
+  }
+  .heading {
+    font-size: 1.2rem;
+    padding: 0 2vw;
+  }
+  .technique-desc,
+  .technique-title {
+    font-size: 0.9rem;
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+}
